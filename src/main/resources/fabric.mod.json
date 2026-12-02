@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "swarmskin",
+	"version": "${version}",
+	"name": "Swarm Skin",
+	"description": "Press V and your body breaks apart into a floating swarm of voxels, one for each pixel of your skin.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/swarmskin/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.swarmskin.SwarmSkinClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "swarmskin.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
